@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T13:23:42.711153+00:00",
+  "updated_utc": "2026-11-28T22:34:48.955719+00:00",
   "state": "success",
   "issue_time_utc": "2026-11-28T00:00:00Z",
   "source_models": [
@@ -8,7 +8,7 @@
   ],
   "forecast_rows": 36,
   "observation_rows": 540,
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/46149171811",
-  "source_commit": "2f5b96b9d9441d7bfbdb297832edcdcd6d5f17fa",
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/46197115453",
+  "source_commit": "0482b738eee5d5e767f4bc292fcac6ad64eb523b",
   "archive_tag": "weather-data-2026-W48"
 }
