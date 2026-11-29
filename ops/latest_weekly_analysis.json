@@ -1,19 +1,18 @@
 {
-  "valid_source_bundles": 5,
+  "valid_source_bundles": 15,
   "excluded_bundles": [],
-  "forecast_rows": 144,
-  "observation_rows": 1498,
+  "forecast_rows": 540,
+  "observation_rows": 1932,
   "models": [
     "ECMWF_IFS",
     "HARMONIE_DINI"
   ],
-  "status": "exploratory",
+  "status": "analysis_ready_for_review",
   "warnings": [
-    "This is exploratory verification, not proof of model superiority.",
-    "Fewer than 10 model issue dates: insufficient independent cases for claims."
+    "This is exploratory verification, not proof of model superiority."
   ],
-  "paired_model_rows": 120,
-  "independent_init_days": 4,
-  "updated_utc": "2026-11-22T16:38:13.966552+00:00",
-  "workflow_run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/45044914062"
+  "paired_model_rows": 520,
+  "independent_init_days": 11,
+  "updated_utc": "2026-11-29T17:10:46.999687+00:00",
+  "workflow_run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/46288102341"
 }
