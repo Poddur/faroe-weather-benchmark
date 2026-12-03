@@ -1,5 +1,5 @@
 {
-  "issue": "2026-12-01T00:00:00Z",
+  "issue": "2026-12-02T00:00:00Z",
   "leads": {
     "6": {
       "status": "complete"
@@ -14,8 +14,8 @@
       "status": "complete"
     }
   },
-  "rows": 36,
+  "rows": 35,
   "job_status": "success",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/46898152454",
-  "commit": "ef88f022fa1f1c1e738226ffa0e3d2c6c5d9ceee"
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/47173476988",
+  "commit": "980e70b58ce45b26375be9a23aa2bb2b9153e07d"
 }
