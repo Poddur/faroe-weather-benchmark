@@ -2,12 +2,12 @@
   "native": {
     "status": "regional_decoded",
     "bigquery_queries": 0,
-    "issue": "2026-12-05T00:00:00Z",
-    "valid": "2026-12-05T06:00:00Z",
-    "url": "https://dmi-opendata.s3.eu-north-1.amazonaws.com/forecastdata/HARMONIE_DINI_SF/HARMONIE_DINI_SF_2026-12-05T000000Z_2026-12-05T060000Z.grib",
+    "issue": "2026-12-06T00:00:00Z",
+    "valid": "2026-12-06T06:00:00Z",
+    "url": "https://dmi-opendata.s3.eu-north-1.amazonaws.com/forecastdata/HARMONIE_DINI_SF/HARMONIE_DINI_SF_2026-12-06T000000Z_2026-12-06T060000Z.grib",
     "source": {
-      "bytes": 621546497,
-      "sha256": "dcb986c453b8dcfa3f15326ca1a4800173d5fce5dde7e2a718758edda0ad4995"
+      "bytes": 620828378,
+      "sha256": "38f7e19414f87ef58b7dec101aa96e000368f3978e2aea4a90ff02a31608e383"
     },
     "checks": {
       "wind_flags": {
@@ -17,8 +17,8 @@
         "v100": 1
       },
       "rotation": "lambert convergence sign -1; checked against native true direction",
-      "direction_error_p95_deg": 0.01810929646670729,
-      "speed_error_p95_ms": 0.0909477952036708
+      "direction_error_p95_deg": 0.017739423236182005,
+      "speed_error_p95_ms": 0.11275630772813532
     },
     "native_cells": 9179,
     "observation_matches": 7
@@ -30,9 +30,9 @@
     "paired": 9,
     "metar": {
       "status": "past_only",
-      "selected_time": "2026-12-05T05:50:00Z",
+      "selected_time": "2026-12-06T05:50:00Z",
       "offset_minutes": 10,
-      "archive_reports": 93
+      "archive_reports": 89
     },
     "scores": [
       {
@@ -42,9 +42,9 @@
         "n": 5,
         "all_observed": 5,
         "days": 1,
-        "raw_MAE": 0.42906799316403976,
-        "physics_MAE": 0.36391685598068035,
-        "delta_MAE": -0.06515113718335941,
+        "raw_MAE": 1.1101531982421737,
+        "physics_MAE": 0.962484281753583,
+        "delta_MAE": -0.1476689164885907,
         "eligible": false
       },
       {
@@ -54,9 +54,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.05406799316403976,
-        "physics_MAE": 0.29415003710410303,
-        "delta_MAE": 0.24008204394006327,
+        "raw_MAE": 1.60085144042971,
+        "physics_MAE": 1.2136135774520715,
+        "delta_MAE": -0.3872378629776385,
         "eligible": false
       },
       {
@@ -66,9 +66,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.1462554931640394,
-        "physics_MAE": 0.12998634540825993,
-        "delta_MAE": -0.01626914775577948,
+        "raw_MAE": 0.14446105957028976,
+        "physics_MAE": 0.2647654143057716,
+        "delta_MAE": 0.12030435473548184,
         "eligible": false
       },
       {
@@ -78,9 +78,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.4040679931640394,
-        "physics_MAE": 0.16014747373030058,
-        "delta_MAE": -0.24392051943373882,
+        "raw_MAE": 1.9153594970702894,
+        "physics_MAE": 1.7988957072836778,
+        "delta_MAE": -0.11646378978661165,
         "eligible": false
       },
       {
@@ -90,9 +90,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.6138336181640396,
-        "physics_MAE": 0.3436658160255792,
-        "delta_MAE": -0.27016780213846037,
+        "raw_MAE": 0.7710235595702901,
+        "physics_MAE": 0.5500515046493,
+        "delta_MAE": -0.22097205492099015,
         "eligible": false
       },
       {
@@ -102,57 +102,57 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.9271148681640407,
-        "physics_MAE": 0.8916346076351589,
-        "delta_MAE": -0.03548026052888176,
+        "raw_MAE": 1.1190704345702898,
+        "physics_MAE": 0.9850952050770942,
+        "delta_MAE": -0.1339752294931955,
         "eligible": false
       },
       {
         "variable": "temp_dry",
         "group": "wind_sector",
-        "label": "W",
+        "label": "SW",
         "n": 5,
         "all_observed": 5,
         "days": 1,
-        "raw_MAE": 0.42906799316403976,
-        "physics_MAE": 0.36391685598068035,
-        "delta_MAE": -0.06515113718335941,
+        "raw_MAE": 1.1101531982421737,
+        "physics_MAE": 0.962484281753583,
+        "delta_MAE": -0.1476689164885907,
         "eligible": false
       },
       {
         "variable": "temp_dry",
         "group": "forecast_strong_wind",
         "label": "False",
-        "n": 5,
-        "all_observed": 5,
+        "n": 4,
+        "all_observed": 4,
         "days": 1,
-        "raw_MAE": 0.42906799316403976,
-        "physics_MAE": 0.36391685598068035,
-        "delta_MAE": -0.06515113718335941,
+        "raw_MAE": 0.9874786376952898,
+        "physics_MAE": 0.8997019578289609,
+        "delta_MAE": -0.08777667986632887,
+        "eligible": false
+      },
+      {
+        "variable": "temp_dry",
+        "group": "forecast_strong_wind",
+        "label": "True",
+        "n": 1,
+        "all_observed": 1,
+        "days": 1,
+        "raw_MAE": 1.60085144042971,
+        "physics_MAE": 1.2136135774520715,
+        "delta_MAE": -0.3872378629776385,
         "eligible": false
       },
       {
         "variable": "temp_dry",
         "group": "forecast_inversion",
         "label": "False",
-        "n": 4,
-        "all_observed": 4,
+        "n": 5,
+        "all_observed": 5,
         "days": 1,
-        "raw_MAE": 0.49977111816403985,
-        "physics_MAE": 0.42239948362378543,
-        "delta_MAE": -0.07737163454025442,
-        "eligible": false
-      },
-      {
-        "variable": "temp_dry",
-        "group": "forecast_inversion",
-        "label": "True",
-        "n": 1,
-        "all_observed": 1,
-        "days": 1,
-        "raw_MAE": 0.1462554931640394,
-        "physics_MAE": 0.12998634540825993,
-        "delta_MAE": -0.01626914775577948,
+        "raw_MAE": 1.1101531982421737,
+        "physics_MAE": 0.962484281753583,
+        "delta_MAE": -0.1476689164885907,
         "eligible": false
       },
       {
@@ -162,9 +162,9 @@
         "n": 4,
         "all_observed": 4,
         "days": 1,
-        "raw_MAE": 1.040225163316147,
-        "physics_MAE": 0.9634892357919931,
-        "delta_MAE": -0.07673592752415392,
+        "raw_MAE": 2.9569643110153567,
+        "physics_MAE": 3.1148973821476167,
+        "delta_MAE": 0.15793307113225996,
         "eligible": false
       },
       {
@@ -174,9 +174,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 1.2316694805713215,
-        "physics_MAE": 0.594455497924292,
-        "delta_MAE": -0.6372139826470296,
+        "raw_MAE": 1.504720878431936,
+        "physics_MAE": 2.231191200486533,
+        "delta_MAE": 0.7264703220545972,
         "eligible": false
       },
       {
@@ -186,9 +186,9 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 2.256704667287286,
-        "physics_MAE": 2.5869749398376998,
-        "delta_MAE": 0.33027027255041386,
+        "raw_MAE": 3.903610528361349,
+        "physics_MAE": 4.229754538789853,
+        "delta_MAE": 0.3261440104285045,
         "eligible": false
       },
       {
@@ -198,8 +198,8 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.24639389109861476,
-        "physics_MAE": 0.24639389109861476,
+        "raw_MAE": 3.6830973050596896,
+        "physics_MAE": 3.6830973050596896,
         "delta_MAE": 0.0,
         "eligible": false
       },
@@ -210,63 +210,63 @@
         "n": 1,
         "all_observed": 1,
         "days": 1,
-        "raw_MAE": 0.4261326143073658,
-        "physics_MAE": 0.4261326143073658,
-        "delta_MAE": 0.0,
+        "raw_MAE": 2.7364285322084534,
+        "physics_MAE": 2.3155464842543907,
+        "delta_MAE": -0.4208820479540627,
         "eligible": false
       },
       {
         "variable": "wind_speed",
         "group": "wind_sector",
-        "label": "W",
+        "label": "SW",
         "n": 4,
         "all_observed": 4,
         "days": 1,
-        "raw_MAE": 1.040225163316147,
-        "physics_MAE": 0.9634892357919931,
-        "delta_MAE": -0.07673592752415392,
+        "raw_MAE": 2.9569643110153567,
+        "physics_MAE": 3.1148973821476167,
+        "delta_MAE": 0.15793307113225996,
         "eligible": false
       },
       {
         "variable": "wind_speed",
         "group": "forecast_strong_wind",
         "label": "False",
-        "n": 4,
-        "all_observed": 4,
+        "n": 3,
+        "all_observed": 3,
         "days": 1,
-        "raw_MAE": 1.040225163316147,
-        "physics_MAE": 0.9634892357919931,
-        "delta_MAE": -0.07673592752415392,
+        "raw_MAE": 3.44104545520983,
+        "physics_MAE": 3.409466109367978,
+        "delta_MAE": -0.03157934584185229,
+        "eligible": false
+      },
+      {
+        "variable": "wind_speed",
+        "group": "forecast_strong_wind",
+        "label": "True",
+        "n": 1,
+        "all_observed": 1,
+        "days": 1,
+        "raw_MAE": 1.504720878431936,
+        "physics_MAE": 2.231191200486533,
+        "delta_MAE": 0.7264703220545972,
         "eligible": false
       },
       {
         "variable": "wind_speed",
         "group": "forecast_inversion",
         "label": "False",
-        "n": 3,
-        "all_observed": 3,
+        "n": 4,
+        "all_observed": 4,
         "days": 1,
-        "raw_MAE": 0.6347319953257674,
-        "physics_MAE": 0.4223273344434242,
-        "delta_MAE": -0.21240466088234322,
-        "eligible": false
-      },
-      {
-        "variable": "wind_speed",
-        "group": "forecast_inversion",
-        "label": "True",
-        "n": 1,
-        "all_observed": 1,
-        "days": 1,
-        "raw_MAE": 2.256704667287286,
-        "physics_MAE": 2.5869749398376998,
-        "delta_MAE": 0.33027027255041386,
+        "raw_MAE": 2.9569643110153567,
+        "physics_MAE": 3.1148973821476167,
+        "delta_MAE": 0.15793307113225996,
         "eligible": false
       }
     ],
     "limitation": "Exploratory new-site geographic proxies; forecast-defined inversion and wind regimes; METAR temperature integer precision and preceding-report timing differ from hourly DMI observations."
   },
   "job_status": "failure",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/47578743387",
-  "commit": "496f039d06aa15b300667df6a02f5053f6e2eabd"
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/47712712401",
+  "commit": "bb7e01ec051ce08c5f436bf9be76a04575defccc"
 }
