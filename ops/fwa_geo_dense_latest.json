@@ -1,6 +1,21 @@
 {
-  "status": "no_availability_receipt",
-  "job_status": "failure",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/48209749177",
-  "commit": "81212ccbcee6b3215c2be06222582708252f0a6b"
+  "issue": "2026-12-09T00:00:00Z",
+  "leads": {
+    "6": {
+      "status": "complete"
+    },
+    "12": {
+      "status": "complete"
+    },
+    "18": {
+      "status": "complete"
+    },
+    "24": {
+      "status": "complete"
+    }
+  },
+  "rows": 33,
+  "job_status": "success",
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/48486945161",
+  "commit": "d8351086fd7202257e57cb731601010830a1a107"
 }
