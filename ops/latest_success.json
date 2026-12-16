@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T15:33:46.453796+00:00",
+  "updated_utc": "2026-12-16T23:13:12.366682+00:00",
   "state": "success",
   "issue_time_utc": "2026-12-16T00:00:00Z",
   "source_models": [
@@ -7,8 +7,8 @@
     "HARMONIE_DINI"
   ],
   "forecast_rows": 36,
-  "observation_rows": 491,
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/49833447307",
-  "source_commit": "388f9e911d6da35c516136cd0f96877f40966714",
+  "observation_rows": 497,
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/49928449705",
+  "source_commit": "21dcc2cf4b4dab8ffd725bb58aa1d8b2d385c4d0",
   "archive_tag": "weather-data-2026-W51"
 }
