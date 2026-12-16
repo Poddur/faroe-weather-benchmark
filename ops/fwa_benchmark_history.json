@@ -2609,38 +2609,86 @@
       "terrain_distance_m": 0.0,
       "native_distance_km": 0.9908131203054733,
       "algorithm": "fixed_native_boundary_v1"
+    },
+    {
+      "station": "06011",
+      "parameter": "temp_dry",
+      "run": "2026-12-16T09:00:00Z",
+      "valid": "2026-12-16T15:00:00Z",
+      "lead_hours": 6.0,
+      "observation": 6.5,
+      "raw_prediction": 7.10181579589846,
+      "physics_prediction": 6.9356400633958275,
+      "raw_abs_error": 0.6018157958984602,
+      "physics_abs_error": 0.4356400633958275,
+      "terrain_match": "matched_terrain",
+      "terrain_distance_m": 0.0,
+      "native_distance_km": 0.48238599748717226,
+      "algorithm": "fixed_native_boundary_v1"
+    },
+    {
+      "station": "06011",
+      "parameter": "wind_speed",
+      "run": "2026-12-16T09:00:00Z",
+      "valid": "2026-12-16T15:00:00Z",
+      "lead_hours": 6.0,
+      "observation": 8.7,
+      "raw_prediction": 11.268619972740876,
+      "physics_prediction": 11.053203575287048,
+      "raw_abs_error": 2.5686199727408763,
+      "physics_abs_error": 2.353203575287049,
+      "terrain_match": "matched_terrain",
+      "terrain_distance_m": 0.0,
+      "native_distance_km": 0.48238599748717226,
+      "algorithm": "fixed_native_boundary_v1"
+    },
+    {
+      "station": "06012",
+      "parameter": "temp_dry",
+      "run": "2026-12-16T09:00:00Z",
+      "valid": "2026-12-16T15:00:00Z",
+      "lead_hours": 6.0,
+      "observation": 6.5,
+      "raw_prediction": 5.88599548339846,
+      "physics_prediction": null,
+      "raw_abs_error": 0.6140045166015398,
+      "physics_abs_error": null,
+      "terrain_match": "no_terrain_profile",
+      "terrain_distance_m": null,
+      "native_distance_km": 0.9276854236072268,
+      "algorithm": "fixed_native_boundary_v1"
     }
   ],
   "summary": [
     {
       "parameter": "temp_dry",
-      "all_observations": 93,
-      "paired": 69,
+      "all_observations": 95,
+      "paired": 70,
       "unique_dates": 25,
       "stations": [
         "06009",
         "06011",
         "06014"
       ],
-      "raw_MAE": 0.6706891488337892,
-      "physics_MAE": 0.5348267526408027,
-      "improvement_pct": 20.257133491607448,
+      "raw_MAE": 0.6697052437918559,
+      "physics_MAE": 0.5334097999373031,
+      "improvement_pct": 20.351556915226034,
       "paired_MAE_delta_ci95": null,
       "conclusion": "insufficient_prospective_evidence"
     },
     {
       "parameter": "wind_speed",
-      "all_observations": 70,
-      "paired": 69,
+      "all_observations": 71,
+      "paired": 70,
       "unique_dates": 25,
       "stations": [
         "06009",
         "06011",
         "06014"
       ],
-      "raw_MAE": 2.043229916060937,
-      "physics_MAE": 2.0971235272588755,
-      "improvement_pct": -2.6376674878487494,
+      "raw_MAE": 2.050735488299222,
+      "physics_MAE": 2.100781813659278,
+      "improvement_pct": -2.4404086068438913,
       "paired_MAE_delta_ci95": null,
       "conclusion": "insufficient_prospective_evidence"
     }
