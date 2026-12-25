@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-24T21:24:38.550243+00:00",
+  "updated_utc": "2026-12-25T11:46:30.181165+00:00",
   "state": "success",
-  "issue_time_utc": "2026-12-24T00:00:00Z",
+  "issue_time_utc": "2026-12-24T12:00:00Z",
   "source_models": [
     "ECMWF_IFS",
     "HARMONIE_DINI"
   ],
   "forecast_rows": 36,
-  "observation_rows": 534,
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/51669207350",
-  "source_commit": "77ff05fa15cb5511ed97e6d2904fadf02b9afe22",
+  "observation_rows": 532,
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/51779346823",
+  "source_commit": "4387552b2e9a6bebc3eae08b6447bcea34d8b9de",
   "archive_tag": "weather-data-2026-W52"
 }
