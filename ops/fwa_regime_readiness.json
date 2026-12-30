@@ -1156,6 +1156,6 @@
     "Dataset cannot establish best-model status without external baselines and seasonal skill evidence"
   ],
   "job_status": "success",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/51446890203",
-  "commit": "0022095a7791c41d28b6c94163c6817e617c6baa"
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/52855457453",
+  "commit": "43f0bf1189a9ecb64b7cad7efdbf2b6b5705057c"
 }
