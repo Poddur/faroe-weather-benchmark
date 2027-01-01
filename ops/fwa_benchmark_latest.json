@@ -1,12 +1,12 @@
 {
   "status": "regional_decoded",
   "bigquery_queries": 0,
-  "issue": "2026-12-31T09:00:00Z",
-  "valid": "2026-12-31T15:00:00Z",
-  "url": "https://dmi-opendata.s3.eu-north-1.amazonaws.com/forecastdata/HARMONIE_DINI_SF/HARMONIE_DINI_SF_2026-12-31T090000Z_2026-12-31T150000Z.grib",
+  "issue": "2027-01-01T09:00:00Z",
+  "valid": "2027-01-01T15:00:00Z",
+  "url": "https://dmi-opendata.s3.eu-north-1.amazonaws.com/forecastdata/HARMONIE_DINI_SF/HARMONIE_DINI_SF_2027-01-01T090000Z_2027-01-01T150000Z.grib",
   "source": {
-    "bytes": 622567172,
-    "sha256": "2d236c3aa8e06e202b078e6ce7cb99c79f44d8a9edede94505e0eee3462fd03c"
+    "bytes": 622324268,
+    "sha256": "fb8a2f7af2c6762b76d69f8f6ceee95d886a9fee7bc1fd25dffec33b206cf58f"
   },
   "checks": {
     "wind_flags": {
@@ -16,8 +16,8 @@
       "v100": 1
     },
     "rotation": "lambert convergence sign -1; checked against native true direction",
-    "direction_error_p95_deg": 0.01732143392598573,
-    "speed_error_p95_ms": 0.10633919227321531
+    "direction_error_p95_deg": 0.01741588877330571,
+    "speed_error_p95_ms": 0.10033264882817985
   },
   "native_cells": 9179,
   "observation_matches": 7,
@@ -30,24 +30,24 @@
         "parameter": "temp_dry",
         "matched": 3,
         "all_observed": 4,
-        "raw_MAE": 0.6995646158854242,
-        "physics_MAE": 0.3943832572234596,
-        "improvement_pct": 43.6244703822967
+        "raw_MAE": 0.9585367838541744,
+        "physics_MAE": 0.6609447843392678,
+        "improvement_pct": 31.046487159138614
       },
       {
         "parameter": "wind_speed",
         "matched": 3,
         "all_observed": 3,
-        "raw_MAE": 4.240521253477746,
-        "physics_MAE": 3.8174048533261207,
-        "improvement_pct": 9.977933722289867
+        "raw_MAE": 3.2464018468240297,
+        "physics_MAE": 3.4719411983232735,
+        "improvement_pct": -6.947363947562124
       }
     ],
-    "forecast_run": "2026-12-31T09:00:00Z",
-    "forecast_valid": "2026-12-31T15:00:00Z",
+    "forecast_run": "2027-01-01T09:00:00Z",
+    "forecast_valid": "2027-01-01T15:00:00Z",
     "restrictions": "One forecast snapshot. Pre-registered fixed algorithm, no fit. Only same-station paired observations; do not infer scientific gain from a single day."
   },
   "job_status": "failure",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/53044013476",
-  "commit": "fb1cc99ee99f914c6dcd7692098a94250f5cc4a7"
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/53207767526",
+  "commit": "50dfa175260c751007b18a3e9707b359bb0636d9"
 }
