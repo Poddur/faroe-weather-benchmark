@@ -5,10 +5,9 @@
   "mode": "retrospective",
   "bigquery_queries": 0,
   "missing_issues": [],
-  "valid_source_bundles": 43,
+  "valid_source_bundles": 44,
   "excluded_bundles": [],
   "eligible_issues": [
-    "2026-12-16 12:00:00+00:00",
     "2026-12-17 00:00:00+00:00",
     "2026-12-17 12:00:00+00:00",
     "2026-12-18 00:00:00+00:00",
@@ -31,10 +30,11 @@
     "2026-12-28 00:00:00+00:00",
     "2026-12-28 12:00:00+00:00",
     "2026-12-29 00:00:00+00:00",
-    "2026-12-30 00:00:00+00:00"
+    "2026-12-30 00:00:00+00:00",
+    "2026-12-31 00:00:00+00:00"
   ],
   "job_status": "failure",
-  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/53006675310",
-  "commit": "db9f932d5d7d8a92f62de5618abfd31fa6d9bdb6",
-  "updated_utc": "2026-12-31T17:22:04.285862+00:00"
+  "run_url": "https://github.com/Poddur/faroe-weather-benchmark/actions/runs/53173471074",
+  "commit": "a3b8a17a43a30a3564f8683e583eb6be6f8d6a94",
+  "updated_utc": "2027-01-01T17:35:21.321121+00:00"
 }
